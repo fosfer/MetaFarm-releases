@@ -4,6 +4,6 @@
 
 ![QR](MetaFarm-qr.png)
 
-Версия 2.99 — [MetaFarm-2.99.apk](https://raw.githubusercontent.com/fosfer/MetaFarm-releases/main/MetaFarm-2.99.apk)
+Версия 2.100 — [MetaFarm-2.100.apk](https://raw.githubusercontent.com/fosfer/MetaFarm-releases/main/MetaFarm-2.100.apk)
 
 После скачивания откройте файл и разрешите установку из этого источника. Нужен Android 15+.
